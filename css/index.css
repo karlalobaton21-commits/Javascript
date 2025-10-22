@@ -1,0 +1,179 @@
+:root{
+    --primary-color: rgb(27, 39, 51);
+    --second-color : #F7DF1E ;
+    --third-color:  rgb(255, 255, 255);
+}
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: var(--third-color);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    height: 100vh;
+ 
+}
+/*barra de navegacion*/
+header{
+    position: sticky; top: 0; z-index: 9999;
+}
+nav img{
+    width: 100px;
+    padding: 10px;
+}
+nav{
+    position: sticky; top: 0;
+    display: flex;
+    justify-content: space-between;
+    background-color:var(--primary-color);
+    align-items: center;
+    width: 100%;
+    padding-right: 300px;
+    padding-left: 40px;
+
+
+}
+
+.logo{
+    margin-left: 0;
+    align-items: center;
+    display: flex;
+    color: var(--third-color);
+    padding: 0;
+    margin-left:  0px;
+
+}
+.logo h1{
+    margin-left: 25px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+nav ul a{
+    color:var(--third-color);
+    text-decoration: none;
+    padding: 5px 50px;
+
+}
+/*fin de la barra*/
+
+/* inicio contenedor main*/
+.cuerpo {
+    display: flex;
+    text-align: center;
+    padding-top: 40px;
+    padding-left: 40px;
+    margin-bottom: 80px; 
+}
+/* inicio contenedor izq*/
+.cuerpo .texto{
+    background-color: var(--primary-color);
+    margin: 40px 20px 40px 0;
+    padding: 90px 60px 0 ;
+    color: var(--third-color);
+    border-radius: 30px;
+    font-size: 20px;
+}
+/* inicio contenedor botones*/
+.cuerpo .texto .botones button:first-child {
+    margin-right: 30px; 
+}
+.cuerpo .texto .botones {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 0; 
+    padding: 0;
+}
+.cuerpo .texto .botones button {
+
+    border: none;
+    cursor: pointer;
+    background-color: var(--second-color);
+    padding: 0; 
+    border-radius: 30px; 
+    transition: background-color 0.3s ease;
+}
+.cuerpo .texto .botones a {
+    display: inline-block;
+    color: var(--primary-color);
+    padding: 15px 30px; 
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+.cuerpo .texto .botones button:hover {
+    transform: scale(1.05);
+}
+.cuerpo .texto .botones button:hover a {
+    color: var(--primary-color); 
+}
+/* inicio contenedor botones*/
+/* fin contenedor izq*/
+
+/* inicio contenedor der*/
+.terminos{
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 25px; 
+    max-width: 900px;
+    padding: 0 20px;
+}
+.card-titulo { 
+    grid-column: 1 / span 2; 
+    text-align: center; 
+    font-size: 1.1em; 
+    color: var(--primary-color); 
+}
+.card-item {
+    background-color: white; 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 20px;
+    text-align: center;
+}
+.card-item .descripcion {
+    color: var(--primary-color);
+    padding: 0 15px 0 ;  
+}
+.card-item:hover{
+    background-color: var(--third-color); 
+    color: black;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+    border-radius: 7px;
+    margin: 5px ;
+    padding: 10px 10px 0;
+
+}
+.card-item:hover .descripcion {
+    opacity: 1; 
+    transform: translateY(-5px);
+    padding: 0 20px 0;
+}
+/* fin contenedor der*/
+/* fin contenedor main*/
+
+/*inicio de pie de pagina*/
+footer{
+    align-self: self-end;
+}
+.pie{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: var(--primary-color);
+    color: rgb(185, 185, 185);
+    padding: 0 40px;
+    align-items: center;
+
+}
+.pie .item3 nav a {
+    color: rgb(185, 185, 185);
+    text-decoration: none;
+    padding: 0 15px; 
+}
+/*inicio de pie de pagina*/

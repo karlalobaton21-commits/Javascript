@@ -1,0 +1,164 @@
+:root{
+    --primary-color: rgb(25, 36, 46);
+    --second-color : rgb(255, 230, 100) ;
+    --third-color:  rgb(255, 255, 255);
+}
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: var(--third-color);
+
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+
+    overflow-x: hidden;
+
+}
+/*barra de navegacion*/
+header{
+    position: sticky; top: 0; z-index: 9999;
+}
+nav img{
+    width: 100px;
+    padding: 10px;
+}
+nav{
+    position: sticky; top: 0;
+    display: flex;
+    justify-content: space-between;
+    background-color:var(--primary-color);
+    align-items: center;
+    width: 100%;
+    padding-right: 300px;
+    padding-left: 40px;
+
+
+}
+
+.logo{
+    margin-left: 0;
+    align-items: center;
+    display: flex;
+    color: var(--third-color);
+    padding: 0;
+    margin-left:  0px;
+
+}
+.logo h1{
+    margin-left: 25px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+}
+nav ul a{
+    color:var(--third-color);
+    text-decoration: none;
+    padding: 5px 50px;
+
+}
+/*fin de la barra*/
+
+
+.cuerpo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 100px;
+}
+.cuerpo .entrada{
+    text-align: center; 
+    margin: 110px 0 110px;
+}
+.cuerpo .entrada .subtitle{
+    margin-top: 50px;
+}
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+    max-width: 1000px; 
+    margin: 40px auto;
+}
+.card {
+    background-color: var(--third-color);
+    border-radius: 12px; 
+    padding: 30px;
+    box-shadow: 2px 4px 8px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease-in-out;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card h3 {
+    margin-top: 10px;
+    color: #333;
+}
+
+.icon {
+    font-size: 36px; 
+    display: block;
+    margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+.cards-container {
+    grid-template-columns: 1fr; 
+    }
+}
+/*inicio de pie de pagina*/
+.pie{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: var(--primary-color);
+    color: rgb(185, 185, 185);
+    padding: 0 40px;
+    align-items: center;
+
+}
+.pie .item3 nav a {
+    color: rgb(185, 185, 185);
+    text-decoration: none;
+    padding: 0 15px; 
+}
+/*inicio de pie de pagina*/
+
+
+/*para que sirve*/
+.cuerpo2{
+    margin: 90px 200px 120px;
+    padding: 20px 0 90px 20px;
+    align-items: center;
+    background-color: rgb(37, 53, 68);
+    border-radius: 20px;
+}
+.cuerpo2 .entrada2{
+    align-items: center;
+    text-align: center; 
+    margin: 110px 0 130px;
+}
+.cuerpo2 .entrada2 h1{
+    color: var(--second-color);
+}
+.cuerpo2 .entrada2 .subtitle{
+    margin: 50px 100px 0;
+    padding: 0 90px;
+    color: var(--third-color);
+    font-size: 17px;
+ 
+}
+.ejem{
+    color: var(--third-color);
+    background-color: var(--primary-color);
+    border-radius: 12px;
+    margin: 20px 200px;
+    padding: 15px 30px;
+    box-shadow: 2px 8px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s ease-in-out;
+}
+.ejem:hover{
+    transform: translateY(-5px);
+}

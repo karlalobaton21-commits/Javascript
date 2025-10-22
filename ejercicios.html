@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/ejercicios.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <span class="logo">
+              <div class="img">
+                <img src="./img/javalog-Photoroom.png" alt="">
+              </div>
+              
+              <h1>Introduccion a JavaScript</h1>
+            </span>
+
+            <div class="links">
+              <ul>
+                  <li><a href="./index.html">¿Que es?</a></li>
+                  <li><a href="./comofunciona.html">¿Cómo funciona?</a></li>
+              </ul>
+            </div>
+
+        </nav>
+    </header> 
+    <div class = "titulo"><h1>Ejercicios</h1></div>
+    <main class="cuerpo">
+      
+      <div class="eje">
+        <h3>1. Crea una función que tome dos números como argumentos y devuelva su suma.</h3>
+        <div class="img">
+          <img src="./img/eje1.jpeg" alt="">
+        </div>
+        
+        <p>Descripción:
+        La función sumar está diseñada para aceptar dos valores numéricos como entrada (llamados num1 y num2). La única tarea que realiza es sumar estos dos números y luego devolver el resultado usando la palabra clave return.
+        Al ejecutar console.log(sumar(6, 3)), se pasa el 6 y el 3 a la función, esta retorna el valor 9, que luego es impreso en la consola. Esto demuestra cómo encapsular una lógica simple en un bloque de código reutilizable.</p>
+      </div>
+
+      <div class="eje">
+        <h3>2. Crea una función que tome una cadena como argumento y devuelva el número de
+        caracteres que tiene.</h3>
+        <div class="img">
+          <img src="./img/eje2.jpeg" alt="">
+        </div>
+        
+        <p>Descripción:
+        La función recibe una cadena de texto a través del parámetro texto y utiliza la propiedad .length (una característica inherente de los strings en JavaScript) para obtener el número total de caracteres. Luego, devuelve ese número. Al ejecutarla con la palabra "arracacha", la función calcula y retorna el valor 9, que es impreso en la consola. Es un ejemplo sencillo y eficaz de cómo utilizar las propiedades internas de los datos para realizar cálculos.</p>
+      </div>
+
+      <div class="eje">
+        <h3>3. Solicita al usuario su edad y muestra un mensaje que indique si es mayor de edad o no.</h3>
+        <div class="img">
+          <img src="./img/eje3.jpeg" alt="">
+        </div>
+        srcset="">
+        <p>Descripción:
+        El programa primero usa la función prompt para pedir al usuario que ingrese su edad. Luego, usa una estructura condicional if...else if para evaluar el valor. Si la variable edad es mayor o igual a 18 (>= 18), imprime "eres mayor de edad". Si no, y si es menor de 18, imprime "eres menor de edad". El resultado final ("eres menor de edad") sugiere que el usuario ingresó un número menor a 18 en el prompt.</p>
+      </div>
+
+      <div class="eje">
+        <h3>4. Pide al usuario que ingrese un número y muestra un mensaje que indique si es
+        positivo o negativo.</h3>
+        <div class="img">
+          <img src="./img/eje4.jpeg" alt="">
+        </div>
+        
+        <p>Descripción:
+        El programa comienza solicitando al usuario que ingrese un número usando prompt. Después, aplica una estructura if...else if para la lógica:</p>
+        <ul>
+          <li>Verifica si el número es mayor o igual a cero (>= 0). Si lo es, lo clasifica como "positivo" (técnicamente, cero es no negativo).</li>
+        <li>Si la primera condición es falsa, verifica si el número es menor que cero  y, de ser así, lo clasifica como "negativo".
+        El resultado final ("es un numero positivo") indica que el valor ingresado por el usuario fue cero o un número positivo.</li>
+        </ul>
+      </div>
+
+      <div class="eje">
+        <h3>5. Solicitar al usuario dos numeros y que seleccione de las operaciones basicas y
+        muestre el resultado</h3>
+         
+        <div class="img">
+          <img src="./img/eje5.jpeg" alt="">
+        </div>
+
+        <p>Descripción:
+        El programa primero solicita al usuario que ingrese dos números (num1 y num2) y los convierte a tipo numérico con Number(). Luego, pide al usuario que ingrese la palabra "multiplicacion" o "division" para elegir la operación.</p>
+
+        Finalmente, utiliza una estructura condicional if...else if:
+        <ul>
+          <li>Si la variable operacion es estrictamente igual a "multiplicacion", imprime el resultado de num1 * num2.</li>
+          <li>Si la condición anterior no se cumple, pero la variable es estrictamente igual a "division", imprime el resultado de num1 / num2.</li>
+        </ul>
+      </div>
+
+      <div class="eje">
+        <h3>6. Pide al usuario que ingrese un número y muestra un mensaje que indique si es par o
+        impar.</h3>
+        <div class="img">
+          <img src="./img/eje6.jpeg" alt="">
+        </div>
+        
+        <P></P>
+      </div>
+
+      <div class="eje">
+        <h3>7. Solicita al usuario su nombre y su género, y muestra un mensaje que indique si es
+        hombre o mujer.</h3>
+        <div class="img">
+          <img src="./img/eje7.jpeg" alt="">
+        </div>
+        
+        <p>Descripción:
+        El programa primero solicita un número al usuario usando prompt y lo convierte a tipo numérico con Number(). Luego, utiliza un bucle for que itera 10 veces (desde i = 1 hasta i = 10). La intención es calcular y mostrar numero * i (la multiplicación). Sin embargo, el código ejecuta erróneamente una suma (numero + i) en lugar de la multiplicación.
+
+        En el ejemplo mostrado (donde el usuario aparentemente ingresó 0), la tabla debería mostrar solo ceros, pero debido al error de suma, se imprime el valor de la variable i (0 x 1 = 1, 0 x 2 = 2, etc.), lo que demuestra la falla lógica.</p>
+      </div>
+
+      <div class="eje">
+        <h3>8. Realizar la tabla de multiplicar del número ingresado por el usuario</h3>
+        <div class="img">
+          <img src="./img/eje8.jpeg" alt="">
+        </div>
+        
+        <p>Descripción:
+        El programa primero solicita un número al usuario usando prompt y lo convierte a tipo numérico con Number(). Luego, utiliza un bucle for que itera 10 veces (desde i = 1 hasta i = 10). La intención es calcular y mostrar numero * i (la multiplicación). Sin embargo, el código ejecuta erróneamente una suma (numero + i) en lugar de la multiplicación.
+
+        En el ejemplo mostrado (donde el usuario aparentemente ingresó 0), la tabla debería mostrar solo ceros, pero debido al error de suma, se imprime el valor de la variable i (0 x 1 = 1, 0 x 2 = 2, etc.), lo que demuestra la falla lógica.</p>
+      </div>
+
+      <div class="eje">
+        <h3>9. Crea una función que tome un array de strings como argumento y devuelva un nuevo
+        array con todas las strings en mayúsculas.</h3>
+        <div class="img">
+          <img src="./img/eje9.png" alt="">
+        </div>
+                <p>La función convertirMayusculas crea una lista con las palabras “hola” y “bienvenido”, luego usa el método map, que sirve para recorrer cada elemento del arreglo y aplicar una acción a cada uno, junto con toUpperCase, que convierte las letras a mayúsculas. Finalmente, muestra el resultado en una ventana emergente con un alert.</p>
+      </div>
+
+      <div class="eje">
+        <h3>10. Crear una función que al momento de darle click a un botón que diga Hola, bienvenido al
+        curso práctico de javascript</h3>
+        <div class="img">
+          <img src="./img/eje10.png" alt="">
+        </div>
+        
+        <p>La función mostrarMensaje muestra un mensaje emergente en pantalla utilizando alert, que sirve para desplegar una ventana con un texto. En este caso, el mensaje que aparece es “Hola, bienvenido al curso práctico de JavaScript”.</p>
+      </div>
+
+      <div class="eje">
+        <h3>11. Crear una función donde coloque el nombre, la edad y la profesión me muestre un
+        mensaje Bienvenido Jimmy Lombana al curso de java, tiene 30 años y eres Ingeniero de sistemas</h3>
+        <div class="img">
+          <img src="./img/eje11.png" alt="">
+        </div>
+        
+        <p>La función mensaje pide al usuario que escriba su nombre, edad y oficio mediante prompt, que sirve para mostrar una ventana donde el usuario puede ingresar información. Luego, con alert, muestra un mensaje personalizado que combina esos datos, dando la bienvenida al usuario al curso de JavaScript junto con su edad y profesión.</p>
+      </div>
+      
+    </main>  
+    <footer>
+      <div class="pie">
+        <div class="item1">
+          <p>© 2025 - Creado por Karla Lobatón</p>
+        </div>
+        <div class="item2">
+          <p>JavaScript es un lenguaje de programación que permite agregar interactividad a las páginas web, haciendo que respondan a las acciones del usuario.</p>
+        </div>
+        <div class="item3">
+          <nav>
+            <a href="#inicio">Inicio</a> |
+              <a href="#conceptos">Conceptos</a> |
+              <a href="#ejemplos">Ejemplos</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>
